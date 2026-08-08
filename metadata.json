@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Learning",
+  "description": "Dark-themed interactive course player and e-learning platform with offline downloads, progress tracking, and lecture syllabus",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
